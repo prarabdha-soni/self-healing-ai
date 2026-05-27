@@ -1,0 +1,15 @@
+fastapi==0.115.0
+uvicorn[standard]
+httpx
+pydantic==2.7.0
+pydantic-settings==2.3.0
+sqlalchemy[asyncio]
+aiosqlite
+fakeredis
+prometheus-client
+python-dotenv
+anthropic
+openai
+pytest
+pytest-asyncio
+mypy
